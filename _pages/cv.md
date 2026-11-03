@@ -5,7 +5,15 @@ permalink: /cv/
 ---
 ## Curriculum Vitae
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
+[Download my Resume](/assets/RESUME.pdf) | relative_url }}) in PDF format.
+
+<iframe
+  src="{{ '/assets/RESUME.pdf' | relative_url }}"
+  title="Resume PDF"
+  width="100%"
+  height="900">
+  <p>Your browser cannot display the PDF. Use the download link above to view it.</p>
+</iframe>
 
 
 **Email:** [vek26@cornell.edu](mailto:vek26@cornell.edu) | | | **Phone:** 516 787 0463
