@@ -1,9 +1,16 @@
 ---
 layout: project
 title: Fluids Dissection
-description: A short description
-technologies: 
+description: This pages documents a group to dissect a fluid machine, specifically a weed wacker, for a fluid mechanics class.
 image: 
 ---
 
 Write the project details here using Markdown.
+
+<div style="margin: 15px 0;">
+  <iframe width="100%" height="480"
+    src="https://www.youtube.com/embed/hmDie4D2hu8"
+    style="max-width:854px; aspect-ratio:16/9; height:auto; border-radius:8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"
+    allowfullscreen>
+  </iframe>
+</div>
